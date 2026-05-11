@@ -1,0 +1,10 @@
+Deposit: 100
+Withdraw: 50
+Withdraw: 50
+Deposit: 100
+Withdraw: 50
+Deposit: 100
+Withdraw: 50
+Deposit: 100
+Withdraw: 50
+Deposit: 100
